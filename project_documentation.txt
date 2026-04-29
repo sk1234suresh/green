@@ -1,0 +1,59 @@
+ECOBITES - PROJECT DOCUMENTATION
+================================
+
+Project Name: EcoBites
+Type: Sustainable Food Delivery Web Application
+Technology Stack: Next.js 14+, React, CSS Modules, FontAwesome
+
+1. OVERVIEW
+-----------
+EcoBites is a modern food delivery platform focused on eco-friendly and organic options. 
+The application prioritizes sustainability through zero-carbon delivery, 
+biodegradable packaging, and partnerships with eco-certified restaurants.
+
+2. CORE FEATURES
+----------------
+*   Premium UI/UX: High-quality design with glassmorphism, smooth animations, and responsive layouts.
+*   Smart Search System:
+    - Hero Search: Location-based food discovery on the landing page.
+    - Global Navbar Search: Combined Location and Food search bar in the navbar.
+    - Menu Filtering: Advanced search and category filtering on the food page.
+*   Interactive AI Assistant: 'Biti', an AI-powered chatbot for customer support.
+*   Sustainable Fleet Tracking: Real-time map tracking for zero-emission deliveries.
+*   Eco-Badging: Clear labeling for Organic (🌿) and Veg (🥦) options.
+*   Sustainability Rewards: CO2 savings tracking and tree planting per order.
+
+3. PAGE STRUCTURE
+-----------------
+*   / (Home): Hero section, stats, featured categories, and ecological promise.
+*   /food: Full interactive menu with categories (Salads, Pizza, Burgers, etc.) and cart management.
+*   /map: Live delivery tracking interface.
+*   /dashboard: User statistics, recent orders, and savings reports.
+*   /profile: User account management and preferences.
+
+4. TECHNICAL SPECIFICATIONS
+---------------------------
+*   Styling: CSS Modules for component-level isolation and a global design system in globals.css.
+*   Components:
+    - Navbar: Responsive with an expanding 'Location | Search' bar.
+    - ChatBot: Floating persistent AI assistant.
+    - Food Cards: Information-dense cards with ratings, calories, and eco-tags.
+*   Animations: Use of CSS Keyframes and Framer Motion (implied) for "float" and "fadeIn" effects.
+
+5. SUSTAINABILITY GOALS
+-----------------------
+*   Zero-Carbon Delivery via electric vehicles.
+*   100% Biodegradable packaging.
+*   Support for local organic-certified farms.
+*   Environmental impact transparency (CO2 saved, Trees planted).
+
+6. GETTING STARTED
+------------------
+To run the project locally:
+1.  Ensure Node.js is installed.
+2.  Run 'npm install' to install dependencies.
+3.  Run 'npm run dev' to start the development server.
+4.  Navigate to http://localhost:3000
+
+Documentation Generated: 2026-04-29
+Version: 1.1 (Search Design Update)
